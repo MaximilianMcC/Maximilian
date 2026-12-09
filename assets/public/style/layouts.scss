@@ -1,0 +1,221 @@
+main {
+	max-width: 1024px;
+	width: 100%;
+
+	padding: 20px;
+	margin-left: 15px;
+	margin-right: 15px;
+
+	.content-panels {
+		display: grid;
+
+		section.centre {
+			padding: 15px;
+		}
+
+		section.side {
+			padding: 15px;
+
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: flex-start;
+		}
+	}
+
+	@media (max-width: 800px) {
+
+		max-width: 90%;
+		padding: 3px;
+		margin: 0;
+		padding-top: 15px;
+
+		.content-panels {
+			display: block;
+
+			section.side {
+				display: none;
+			}
+		}
+
+		// Add some room on the bottom so
+		// there's a place for the navbar
+		margin-bottom: 50px;
+	}
+}
+
+// todo: nest
+.content-panels-default {
+	@extend .content-panels;
+	grid-template-columns: 1.2fr 5fr 1fr;
+}
+
+// todo: nest
+.content-panels-no-right-panel {
+	@extend .content-panels;
+	grid-template-columns: 1.2fr 6fr;
+}
+
+img {
+	max-width: 100%;
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+p.no-bottom {
+	padding-bottom: 0;
+	margin-bottom: 0;
+}
+
+.gap {
+	height: 1em;
+}
+
+hr {
+	margin: 10px 0;
+	width: 100%;
+}
+
+figcaption {
+	font-style: italic;
+	font-size: 0.8em;
+	margin-top: 3px;
+	text-align: center;
+}
+
+.image-gallery {
+	columns: 3;
+	column-gap: 12px;
+
+	figure {
+		break-inside: avoid;
+		margin-bottom: 12px;
+	}
+}
+
+nav {
+	text-align: left;
+	width: max-content;
+
+	ul {
+		list-style-type: square;
+	}
+}
+
+ul, ol {
+	transform: translateX(2ch);
+}
+
+.inline {
+	width: 50%;
+	padding: 10px;
+	padding-bottom: 0px;
+
+	&-left {
+		@extend .inline;
+		float: left;
+		padding-left: 0;
+	}
+
+	&-right {
+		@extend .inline;
+		float: right;
+		padding-right: 0;
+	}
+
+	&.small {
+		width: 35%;
+	}
+}
+
+.horizontal-image-collection {
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: 1fr;
+
+	img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		padding: 10px;
+	}
+}
+
+.phone-warning {
+	background-color: red;
+	border: yellow 5px dashed;
+	color: white;
+	padding: 15px;
+
+	margin-bottom: 30px;
+	
+	display: none;
+	@media (max-width: 800px) {
+		display: inline-block;
+	}
+}
+
+.phone-navbar-button {
+	background-color: magenta;
+
+	position: fixed;
+	width: 100%;
+	padding: 10px;
+	bottom: 0;
+	left: 0;
+	z-index: 999999999;
+
+	text-align: center;
+
+	button {
+		background-color: transparent;
+		border: none;
+	}
+
+	display: none;
+	@media (max-width: 800px) {
+		display: block;
+	}
+}
+
+.phone-navbar {
+	// TODO: Store the side panel color in a variable and use that
+	background-color: darken(antiquewhite, 10%);
+
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	z-index: 999999999;
+	
+	font-size: 1.3rem;
+	padding: 30px;
+
+	a.home-button {
+		// position: fixed;
+		// bottom: 30px;
+		scale: 1.2;
+	}
+
+	&.hidden {
+		display: none;
+	}
+}
+
+// Twemoji stuff
+// img.emoji {
+// 	display: inline-block;
+// 	height: 1em;
+// 	width: 1em;
+// 	margin: 0 .05em 0 .1em;
+// 	vertical-align: -0.1em;
+// }
+img.emoji {
+	display: inline-block;
+	height: 1em;
+	width: 1em;
+	// vertical-align: middle;
+	vertical-align: -0.2em;
+}
