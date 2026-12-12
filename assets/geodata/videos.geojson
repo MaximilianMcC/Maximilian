@@ -59,13 +59,10 @@
 			"properties": {
 				"label": "Te Waihorotiu Station",
 				"videos": [
-					{
-						"title": "I visited Te Waihorotiu early",
-						"url": "https://www.youtube.com/watch?v=M6rfvgAgUQ0",
-						"uploadDate": "21August2026"
-					}
+					"https://www.youtube.com/watch?v=M6rfvgAgUQ0"
 				],
-				"history": false
+				"historical": false,
+				"the": false
 			}
 		},
 		{
@@ -130,13 +127,10 @@
 			"properties": {
 				"label": "Karanga-a-hape Station",
 				"videos": [
-					{
-						"title": "I visited Karang-a-hape early",
-						"url": "https://www.youtube.com/watch?v=Z7haokxuH4Y",
-						"uploadDate": "14August2026"
-					}
+					"https://www.youtube.com/watch?v=Z7haokxuH4Y"
 				],
-				"history": false
+				"historical": false,
+				"the": false
 			}
 		},
 		{
@@ -171,13 +165,10 @@
 			"properties": {
 				"label": "Maungawhau Station",
 				"videos": [
-					{
-						"title": "I visited Maungawhau early",
-						"url": "https://www.youtube.com/watch?v=dzXdpJZbxpk",
-						"uploadDate": "8August2026"
-					}
+					"https://www.youtube.com/watch?v=dzXdpJZbxpk"
 				],
-				"history": false
+				"historical": false,
+				"the": false
 			}
 		},
 		{
@@ -212,13 +203,10 @@
 			"properties": {
 				"label": "AHB Fence",
 				"videos": [
-					{
-						"title": "Who built this red fence in Auckland?",
-						"url": "https://www.youtube.com/watch?v=IvilTVx-S0A",
-						"uploadDate": "19August2026"
-					}
+					"https://www.youtube.com/watch?v=IvilTVx-S0A"
 				],
-				"history": true
+				"historical": true,
+				"the": true
 			}
 		},
 		{
@@ -265,13 +253,10 @@
 			"properties": {
 				"label": "Victoria Park Markets",
 				"videos": [
-					{
-						"title": "Auckland used to burn all of its rubbish here",
-						"url": "https://www.youtube.com/watch?v=Abl063BP6ec",
-						"uploadDate": "26August2026"
-					}
+					"https://www.youtube.com/watch?v=Abl063BP6ec"
 				],
-				"history": true
+				"historical": true,
+				"the": true
 			}
 		},
 		{
@@ -306,13 +291,10 @@
 			"properties": {
 				"label": "Hobson Street Farmers",
 				"videos": [
-					{
-						"title": "How Farmers Led to the Downfall of Auckland's Tram Network",
-						"url": "https://www.youtube.com/watch?v=VvvvCNLuxMQ",
-						"uploadDate": "2September2026"
-					}
+					"https://www.youtube.com/watch?v=VvvvCNLuxMQ"
 				],
-				"history": true
+				"historical": true,
+				"the": false
 			}
 		},
 		{
@@ -411,13 +393,10 @@
 			"properties": {
 				"label": "Auckland Museum",
 				"videos": [
-					{
-						"title": "How old is the Auckland Museum?",
-						"url": "https://www.youtube.com/watch?v=zZK-N8bF-D0",
-						"uploadDate": "9September2026"
-					}
+					"https://www.youtube.com/watch?v=zZK-N8bF-D0"
 				],
-				"history": true
+				"historical": true,
+				"the": true
 			}
 		},
 		{
@@ -460,13 +439,10 @@
 			"properties": {
 				"label": "Ōnehunga Post Office",
 				"videos": [
-					{
-						"title": "This was Auckland's first post office",
-						"url": "https://www.youtube.com/watch?v=KUt-iIiLFFY",
-						"uploadDate": "10September2026"
-					}
+					"https://www.youtube.com/watch?v=KUt-iIiLFFY"
 				],
-				"history": true
+				"historical": true,
+				"the": true
 			}
 		},
 		{
@@ -517,13 +493,10 @@
 			"properties": {
 				"label": "Temperance & General Building",
 				"videos": [
-					{
-						"title": "This used to be Auckland's tallest building",
-						"url": "https://www.youtube.com/watch?v=NlP5mmCj7WQ",
-						"uploadDate": "23September2026"
-					}
+					"https://www.youtube.com/watch?v=NlP5mmCj7WQ"
 				],
-				"history": true
+				"historical": true,
+				"the": true
 			}
 		},
 		{
@@ -584,13 +557,10 @@
 			"properties": {
 				"label": "Northern Steam Ship Company",
 				"videos": [
-					{
-						"title": "This used to be Auckland's tallest building",
-						"url": "https://www.youtube.com/watch?v=NlP5mmCj7WQ",
-						"uploadDate": "23September2026"
-					}
+					"https://www.youtube.com/watch?v=pUq2hzIe_vI"
 				],
-				"history": true
+				"historical": true,
+				"the": true
 			}
 		},
 		{
@@ -657,40 +627,12 @@
 				]
 			},
 			"properties": {
-				"label": "Hobson Road and Hobson's Grave"
-			}
-		},
-		{
-			"type": "Feature",
-			"geometry": {
-				"type": "Polygon",
-				"coordinates": [
-					[
-						[
-							174.775234,
-							-36.787715
-						],
-						[
-							174.775548,
-							-36.788241
-						],
-						[
-							174.776479,
-							-36.787764
-						],
-						[
-							174.776224,
-							-36.787377
-						],
-						[
-							174.775234,
-							-36.787715
-						]
-					]
-				]
-			},
-			"properties": {
-				"label": "Southern Cross Cable"
+				"label": "Hobson Road and Hobson's Grave",
+				"videos": [
+					"https://www.youtube.com/watch?v=poZXUoUOFrI"
+				],
+				"historical": true,
+				"the": false
 			}
 		},
 		{
@@ -731,7 +673,12 @@
 				]
 			},
 			"properties": {
-				"label": "Grafton Bridge"
+				"label": "Grafton Bridge",
+				"videos": [
+					"https://www.youtube.com/watch?v=Hf6i4Ifec_o"
+				],
+				"historical": true,
+				"the": false
 			}
 		},
 		{
@@ -764,7 +711,276 @@
 				]
 			},
 			"properties": {
-				"label": "The Strand Arcade"
+				"label": "The Strand Arcade",
+				"videos": [
+					"https://www.youtube.com/watch?v=3HNPYvdtrMw"
+				],
+				"historical": true,
+				"the": false
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "MultiPolygon",
+				"coordinates": [
+					[
+						[
+							[
+								174.750375,
+								-36.846586
+							],
+							[
+								174.750566,
+								-36.846654
+							],
+							[
+								174.750502,
+								-36.846751
+							],
+							[
+								174.751135,
+								-36.847004
+							],
+							[
+								174.75121,
+								-36.846893
+							],
+							[
+								174.751615,
+								-36.847009
+							],
+							[
+								174.751953,
+								-36.846508
+							],
+							[
+								174.752302,
+								-36.845933
+							],
+							[
+								174.751245,
+								-36.845485
+							],
+							[
+								174.75118,
+								-36.845581
+							],
+							[
+								174.750987,
+								-36.845508
+							],
+							[
+								174.750375,
+								-36.846586
+							]
+						]
+					],
+					[
+						[
+							[
+								174.758511,
+								-36.856866
+							],
+							[
+								174.758723,
+								-36.856965
+							],
+							[
+								174.758769,
+								-36.85698
+							],
+							[
+								174.758795,
+								-36.856954
+							],
+							[
+								174.758755,
+								-36.856729
+							],
+							[
+								174.758605,
+								-36.856746
+							],
+							[
+								174.758581,
+								-36.856789
+							],
+							[
+								174.758546,
+								-36.856785
+							],
+							[
+								174.758511,
+								-36.856866
+							]
+						]
+					],
+					[
+						[
+							[
+								174.764436,
+								-36.847395
+							],
+							[
+								174.764516,
+								-36.847414
+							],
+							[
+								174.764629,
+								-36.847172
+							],
+							[
+								174.764551,
+								-36.847144
+							],
+							[
+								174.764436,
+								-36.847395
+							]
+						]
+					],
+					[
+						[
+							[
+								174.771938,
+								-36.789261
+							],
+							[
+								174.772008,
+								-36.789354
+							],
+							[
+								174.772185,
+								-36.789261
+							],
+							[
+								174.772059,
+								-36.789111
+							],
+							[
+								174.771943,
+								-36.789165
+							],
+							[
+								174.772002,
+								-36.789225
+							],
+							[
+								174.771938,
+								-36.789261
+							]
+						]
+					],
+					[
+						[
+							[
+								174.79578,
+								-36.821788
+							],
+							[
+								174.79593,
+								-36.822059
+							],
+							[
+								174.79684,
+								-36.82175
+							],
+							[
+								174.796684,
+								-36.821449
+							],
+							[
+								174.796054,
+								-36.821647
+							],
+							[
+								174.79578,
+								-36.821788
+							]
+						]
+					]
+				]
+			},
+			"properties": {
+				"label": "Auckland Gas Company",
+				"videos": [
+					"https://www.youtube.com/watch?v=Rw5o0GXlZPo"
+				],
+				"historical": true,
+				"the": true
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "MultiPolygon",
+				"coordinates": [
+					[
+						[
+							[
+								174.747549,
+								-36.793057
+							],
+							[
+								174.74772,
+								-36.79319
+							],
+							[
+								174.748332,
+								-36.792719
+							],
+							[
+								174.748241,
+								-36.792644
+							],
+							[
+								174.748045,
+								-36.79279
+							],
+							[
+								174.747964,
+								-36.792732
+							],
+							[
+								174.747549,
+								-36.793057
+							]
+						]
+					],
+					[
+						[
+							[
+								174.775234,
+								-36.787715
+							],
+							[
+								174.775548,
+								-36.788241
+							],
+							[
+								174.776479,
+								-36.787764
+							],
+							[
+								174.776224,
+								-36.787377
+							],
+							[
+								174.775234,
+								-36.787715
+							]
+						]
+					]
+				]
+			},
+			"properties": {
+				"label": "Southern Cross Cable",
+				"videos": [
+					"https://www.youtube.com/watch?v=PLQRBKZQOQk"
+				],
+				"historical": false,
+				"the": true
 			}
 		}
 	]
